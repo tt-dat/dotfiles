@@ -15,7 +15,7 @@ set scrolloff=5
 
 " auto change current working dir whenever opening files, switch buffers,
 " change windows
-set autochdir
+"set autochdir
 
 " tab completion behaves like the bash shell
 set wildmode=longest,list
@@ -66,9 +66,6 @@ set wildmode=longest,list
 " }}}
 
 
-" jump outside current }, ), ], ...
-" very useful and help protect your little finger from shift
-inoremap jj <esc>/[})\]"']<cr>a
 
 
 
@@ -78,6 +75,7 @@ inoremap jj <esc>/[})\]"']<cr>a
 " auto indent
 filetype plugin indent on
 	autocmd!
+	autocmd FileType *.c set tabstop=2 shiftwidth=2 softtabstop=2
 	autocmd FileType *.c gg=G
 " }}}
 
@@ -141,6 +139,14 @@ augroup END
 " using jk instead of <esc> in insert mode
 inoremap jk <esc>
 inoremap <c-u> <esc>gUiwea
+
+" jump outside current }, ), ], ...
+" " very useful and help protect your little finger from shift
+inoremap kj <esc>/[})\]"']<cr>a
+
+inoremap jj <cr>
+
+
 " }}}
 
 " VISUAL_MODE {{{
