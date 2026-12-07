@@ -11,6 +11,9 @@ export EDITOR=vi
 export VISUAL=vim
 
 
+export DEBUGINFOD_URLS="https://debuginfod.archlinux.org"
+
+
 # default coloring
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
@@ -41,3 +44,5 @@ gh config set accessible_colors enabled
 gh config set color_labels enabled
 
 
+# bind F12 to capture the screenshot
+bind -x '"\e[24~":"fbgrab ~/Screenshot/$(date +%H:%M:%S__%d-%m-%Y).png 2>/dev/null"'
