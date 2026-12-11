@@ -110,7 +110,7 @@ set incsearch
 set showmatch
 set matchtime=5
 
-set tabstop=4 shiftwidth=4 softtabstop=4 
+set tabstop=4 shiftwidth=4 softtabstop=4   
 
 
 
@@ -118,11 +118,22 @@ set tabstop=4 shiftwidth=4 softtabstop=4
 
 
 " LEADER {{{
-let mapleader = "-"
+let mapleader = " "
+nnoremap <Leader>i ^i
+nnoremap <Leader>o O  
+nnoremap <Leader>a g_a
+nnoremap <Leader>c vg_c
+nnoremap <Leader>v V 
+nnoremap <Leader>d D
+
+vnoremap <Leader>i ^i
+vnoremap <Leader>a g_a
+
+
 let maplocalleader = "\\"
-nnoremap <LocalLeader>ev :vsp $MYVIMRC<cr>
-nnoremap <LocalLeader>sv :source $MYVIMRC<cr>
-nnoremap <LocalLeader>fo }i" }}}<esc>{i"  {{{<esc>3hi
+nnoremap <LocalLeader>ev :vsp $MYVIMRC<cr>   
+nnoremap <LocalLeader>sv :source $MYVIMRC<cr> 
+nnoremap <LocalLeader>fo }i" }}}<esc>{i"  {{{<esc>3hi  
 " }}}
 
 
@@ -142,9 +153,10 @@ inoremap <c-u> <esc>gUiwea
 
 " jump outside current }, ), ], ...
 " " very useful and help protect your little finger from shift
-inoremap kj <esc>/[})\]"']<cr>a
+inoremap jj <esc>/[})\]"']<cr>a
 
-inoremap jj <cr>
+inoremap kk ;
+inoremap jl ,
 
 
 " }}}
