@@ -8,8 +8,10 @@ shopt -s extglob
 # find . -maxdepth 1 -name "\.?*" -not -name "\.git" -exec ln --force --symbolic --verbose "$PWD/{}" ~/ \;
 
 # !(pattern1|pattern2|...) : match everything except given pattern
-for file in .!(vim|git|.); do
-	ln -fsv "$PWD/$file" ~/
-done
+if [ -f "$PWD/link.sh" ]; then
+	for file in .!(keyd|git|.); do
+		ln -fsv "$PWD/$file" ~/
+	done
+fi
 
 
