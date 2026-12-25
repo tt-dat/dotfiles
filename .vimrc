@@ -125,9 +125,15 @@ nnoremap <Leader>a g_a
 nnoremap <Leader>c vg_c
 nnoremap <Leader>v V 
 nnoremap <Leader>d D
+nnoremap <Leader>g G
+nnoremap <Leader>f F
+nnoremap <Leader>t T
 
-vnoremap <Leader>i ^i
-vnoremap <Leader>a g_a
+vnoremap <Leader>i I
+vnoremap <Leader>a A
+vnoremap <Leader>g G
+vnoremap <Leader>f F
+vnoremap <Leader>t T
 
 
 let maplocalleader = "\\"
