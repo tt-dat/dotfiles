@@ -15,7 +15,7 @@ set scrolloff=5
 
 " auto change current working dir whenever opening files, switch buffers,
 " change windows
-"set autochdir
+" set autochdir
 
 " tab completion behaves like the bash shell
 set wildmode=longest,list
@@ -178,7 +178,8 @@ inoremap jl ,
 
 
 " using %% to expand to directory of current buffer
-cnoremap <expr> %% getcmdtype() == ':' ? expand('%:h').'/' : '%%'
+cnoremap <expr> %% getcmdtype() == ':' ? expand('%:p:h').'/' : '%%'
+
 
 " easier Ex command retrieval
 cnoremap <C-p> <Up>

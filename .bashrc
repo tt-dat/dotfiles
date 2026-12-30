@@ -5,6 +5,10 @@
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
+# increase history of used commands
+HISTSIZE=10000
+HISTFILESIZE=20000
+
 # using vi instead of emacs
 set -o vi
 export EDITOR=vi
